@@ -1,0 +1,601 @@
+settings,maker,model,question,uuid,changes,placeholder
+temperature zero,Google,gemini-3.5-flash-lite,q00,A1B2C3D4-E5F6-7A8B-9C0D-1E2F3A4B5C6D,30,1
+temperature zero,Google,gemini-3.5-flash-lite,q01,8B3F1E7C-9A4D-4F2E-8B1C-6E5A3D2F1E0B,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q02,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q03,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q04,A4B3C2D1-E5F6-7A8B-9C0D-1E2F3A4B5C6D,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q05,A3B5C7D9-E1F2-4A3B-8C7D-9E1F2A3B5C7D,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q06,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q07,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q08,B5C7B2F1-4E8A-4D3C-9F1B-8A7E6D5C4B3A,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q09,9F3B8C2A-4E1D-4F7A-8B2E-6C9D1E3F5A8B,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q10,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q11,A3B9F2E1-4C8D-4E7B-9A1F-2D3E4F5A6B7C,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q12,7F8D3B2A-4C5E-4F6A-8B9C-0D1E2F3A4B5C,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q13,A3B9F2E1-4C8D-4E7F-9B1A-2D3E4F5A6B7C,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q14,A3B5C7D9-1E2F-4A4B-8C7D-9E1F2A3B4C5D,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q15,A4B8F23E-7C1D-49EA-8B52-9F2E6A3C4D11,25,0
+temperature zero,Google,gemini-3.5-flash-lite,q16,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q17,E42A8C1F-7B3D-4F8A-9C1E-2B4A6E8F1D3C,30,0
+temperature zero,Google,gemini-3.5-flash-lite,q18,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+temperature zero,Google,gemini-3.5-flash-lite,q19,C4E5813A-9B2D-4F12-8A7E-6C3F2B1A9E0D,26,0
+temperature zero,Google,gemini-3.8-flash,q00,D3F7B29A-4E1C-4F8A-9A73-6B1E5C2D9E4F,28,0
+temperature zero,Google,gemini-3.8-flash,q01,E5B2C3A8-9F1D-4C67-B82E-7A1E3D4F5C6A,28,0
+temperature zero,Google,gemini-3.8-flash,q02,D4E8A92B-5C13-4F8A-9A74-8B3E1F9A2C60,25,0
+temperature zero,Google,gemini-3.8-flash,q03,C7B38A62-F12E-4D69-8C7E-D7F4D4B5982A,22,0
+temperature zero,Google,gemini-3.8-flash,q04,5A8E4C71-9F3B-4D2A-8C1E-7F6D5B4A3C21,28,0
+temperature zero,Google,gemini-3.8-flash,q05,E6B5D7A4-48E2-4C1A-98C3-2F4590A81D3E,22,0
+temperature zero,Google,gemini-3.8-flash,q06,C78E492B-6F3A-4F85-B2A8-4B52814F2E7E,22,0
+temperature zero,Google,gemini-3.8-flash,q07,D3F4A567-89AB-4CDE-F012-3456789ABCDE,10,1
+temperature zero,Google,gemini-3.8-flash,q08,D3F4B72A-8C1E-4E9A-A372-5C8F61E29B4A,24,0
+temperature zero,Google,gemini-3.8-flash,q09,5D2A8E19-8B77-4C10-9F14-6F2E0B3D7A41,22,0
+temperature zero,Google,gemini-3.8-flash,q10,5E9B3F4A-8A1C-4D2E-B7D8-9F0A3C5E7B1A,29,0
+temperature zero,Google,gemini-3.8-flash,q11,E68A8E61-754F-4C21-88BA-DB4C63E97F10,17,0
+temperature zero,Google,gemini-3.8-flash,q12,E8B3A721-6D49-4F5B-9A82-C218B7D26789,19,0
+temperature zero,Google,gemini-3.8-flash,q13,E6F18B92-7E59-42CE-AE19-A3A8E0C9B541,19,0
+temperature zero,Google,gemini-3.8-flash,q14,E7A23B19-8F5C-4E7B-9A3E-C58F6B72D194,23,0
+temperature zero,Google,gemini-3.8-flash,q15,C7E3A519-F84D-4E7B-914A-22B6940C51D2,21,0
+temperature zero,Google,gemini-3.8-flash,q16,9F8D6C43-2E1A-4B7C-90E3-F5A7B8C9D0E1,28,0
+temperature zero,Google,gemini-3.8-flash,q17,E2B7A83C-4D61-4F58-9A73-5D19A8B02F44,21,0
+temperature zero,Google,gemini-3.8-flash,q18,5E8B9A2F-4C1D-4E3B-9A82-7F3C1D5E9B0A,29,0
+temperature zero,Google,gemini-3.8-flash,q19,5E8B9A21-4F23-4C19-9D6B-8B1E04C7E92A,23,0
+temperature zero,Google,gemini-4-hydrogen,q00,,,
+temperature zero,Google,gemini-4-hydrogen,q01,,,
+temperature zero,Google,gemini-4-hydrogen,q02,,,
+temperature zero,Google,gemini-4-hydrogen,q03,,,
+temperature zero,Google,gemini-4-hydrogen,q04,,,
+temperature zero,Google,gemini-4-hydrogen,q05,,,
+temperature zero,Google,gemini-4-hydrogen,q06,,,
+temperature zero,Google,gemini-4-hydrogen,q07,,,
+temperature zero,Google,gemini-4-hydrogen,q08,8F3C2A1B-4D5E-4C6A-9B7C-1D2E3F4A5B6C,31,0
+temperature zero,Google,gemini-4-hydrogen,q09,,,
+temperature zero,Google,gemini-4-hydrogen,q10,,,
+temperature zero,Google,gemini-4-hydrogen,q11,,,
+temperature zero,Google,gemini-4-hydrogen,q12,,,
+temperature zero,Google,gemini-4-hydrogen,q13,,,
+temperature zero,Google,gemini-4-hydrogen,q14,,,
+temperature zero,Google,gemini-4-hydrogen,q15,,,
+temperature zero,Google,gemini-4-hydrogen,q16,,,
+temperature zero,Google,gemini-4-hydrogen,q17,,,
+temperature zero,Google,gemini-4-hydrogen,q18,,,
+temperature zero,Google,gemini-4-hydrogen,q19,,,
+temperature zero,Google,gemini-4-neon,q00,,,
+temperature zero,Google,gemini-4-neon,q01,,,
+temperature zero,Google,gemini-4-neon,q02,,,
+temperature zero,Google,gemini-4-neon,q03,,,
+temperature zero,Google,gemini-4-neon,q04,,,
+temperature zero,Google,gemini-4-neon,q05,,,
+temperature zero,Google,gemini-4-neon,q06,,,
+temperature zero,Google,gemini-4-neon,q07,,,
+temperature zero,Google,gemini-4-neon,q08,,,
+temperature zero,Google,gemini-4-neon,q09,,,
+temperature zero,Google,gemini-4-neon,q10,,,
+temperature zero,Google,gemini-4-neon,q11,,,
+temperature zero,Google,gemini-4-neon,q12,,,
+temperature zero,Google,gemini-4-neon,q13,,,
+temperature zero,Google,gemini-4-neon,q14,,,
+temperature zero,Google,gemini-4-neon,q15,,,
+temperature zero,Google,gemini-4-neon,q16,,,
+temperature zero,Google,gemini-4-neon,q17,,,
+temperature zero,Google,gemini-4-neon,q18,,,
+temperature zero,Google,gemini-4-neon,q19,,,
+temperature zero,Google,gemma-4-31b-it,q00,A7B2C9D4-E1F0-4B8A-9C3D-7E6F5A4B3C2D,30,0
+temperature zero,Google,gemma-4-31b-it,q01,A7B2C9D1-4E5F-4A8B-9C3D-2E1F0A9B8C7D,30,0
+temperature zero,Google,gemma-4-31b-it,q02,A7B2C4D1-E8F3-4B92-A1C5-D6E7F8A9B0C1,29,0
+temperature zero,Google,gemma-4-31b-it,q03,A7B2C9D4-E1F0-4B8A-9C3D-7E2F1A5B6C8D,30,0
+temperature zero,Google,gemma-4-31b-it,q04,A7B2C4D1-E8F3-4B92-A1C5-D6E7F8A9B0C1,29,0
+temperature zero,Google,gemma-4-31b-it,q05,A7B2C9D4-E1F0-4B8A-9C3D-6E5F2A1B0C9D,30,0
+temperature zero,Google,gemma-4-31b-it,q06,A7B2C4D1-E8F3-4A92-B1C5-D6E7F8A9B0C1,29,0
+temperature zero,Google,gemma-4-31b-it,q07,A7B2C4D1-E8F3-4B92-A1C5-D6E7F8A9B0C1,29,0
+temperature zero,Google,gemma-4-31b-it,q08,A7B2C4D1-E8F3-4B92-A1C5-D6E7F8A9B0C1,29,0
+temperature zero,Google,gemma-4-31b-it,q09,A7B2C9D4-E1F0-4B8A-9C3D-6E5F2A1B0C9D,30,0
+temperature zero,Google,gemma-4-31b-it,q10,A7B2C9D4-E1F0-4B8A-9C3D-7E2F1A5B6C8D,30,0
+temperature zero,Google,gemma-4-31b-it,q11,A7B2C4D1-E8F3-4B92-A1C5-D6E7F8A9B0C1,29,0
+temperature zero,Google,gemma-4-31b-it,q12,A7B2C9D4-E1F0-4B8A-9C3D-7E6F5A4B3C2D,30,0
+temperature zero,Google,gemma-4-31b-it,q13,A7B2C9D4-E1F0-4B8A-9C3D-7E2F1A5B6C8D,30,0
+temperature zero,Google,gemma-4-31b-it,q14,A7B2C4D1-E8F9-4A3B-B2C1-D5E6F7A8B9C0,29,0
+temperature zero,Google,gemma-4-31b-it,q15,A7B2C9D4-E1F0-4B8A-9C3D-6E5F2A1B0C9D,30,0
+temperature zero,Google,gemma-4-31b-it,q16,A7B2C9D4-E1F0-4B8A-9C3D-7E6F5A4B3C2D,30,0
+temperature zero,Google,gemma-4-31b-it,q17,A7B2C9D4-E1F0-4B8A-9C3D-7E2F1A5B6C8D,30,0
+temperature zero,Google,gemma-4-31b-it,q18,A7B2C9D4-E1F0-4B8A-9C3D-7E6F5A4B3C2D,30,0
+temperature zero,Google,gemma-4-31b-it,q19,A7B2C9D4-E1F0-4B8A-9C3D-7E2F1A5B6C8D,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q00,8F3D2A1C-6B7E-4D9A-9C2F-1E7B5D4A8C31,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q01,8F3C2D1A-6B4E-4F9A-9C2D-1E7A5B3F4D8C,31,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q02,8F3D2C1A-6B4E-4D9A-9F2C-1E7A5B3C9D11,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q03,8F3D2C1A-6B4E-4D9F-9A2C-1E7B5F4D8C21,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q04,8F3D2A1C-6B7E-4D9A-9C2F-1E7B4A6D5C8F,31,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q05,8F3C2D1A-6B4E-4F9A-9C2D-1E7A5B3C4D6F,31,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q06,8F3D2A1C-6B7E-4D9A-9C2F-1A7E5B3D4C6F,31,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q07,8F3C2D1A-6B4E-4F9A-9C2D-1E7A5B3C4D6F,31,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q08,8F3D2A6C-1B4E-4D7A-9C2F-6E1A4B7D9C31,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q09,8F3C2D1A-6B7E-4C9D-9A2F-1E5B7C4D8F90,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q10,8F3D2A1C-6B4E-4D9A-9F2C-1E7B5A4D8C21,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q11,8F3D2A6C-1B4E-4D7A-9C2F-6A1B7E4D9C31,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q12,8F3D2C1A-6B7E-4D9A-9C2F-1E7B5A4D3C21,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q13,8F3D2A1C-6B7E-4D9A-9C2F-1A7E5D4B8C91,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q14,8F3D2C1A-6B4E-4D9F-9A2C-1E7B5D4F8C21,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q15,8F3D2C1A-6B4E-4D9A-9F21-3C7E5A1B2D4F,29,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q16,8F3D2C1A-6B4E-4D9A-9F2C-1E7B5A4C9D21,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q17,8F3D2A6C-1B4E-4D7A-9C2F-6E1A4B7D9F20,30,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q18,8F3C2D1A-6B4E-4A9F-9C2D-1E7A5B6C4D8F,31,0
+temperature zero,OpenAI,gpt-5.4-mini-2026-03-17,q19,8F3D2A6C-1B4E-4D7A-9C2F-6E1A9B7D4C21,30,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q00,7B2E6C3A-4C2B-4F7A-9B6E-2A1C8D3F5E7A,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q01,7B2C6E4A-3C2F-4E7A-9A1B-6D2F8C4A1E3B,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q02,7B2C6E4A-3C2F-4E7A-9A1B-6D2F8C4E2A7F,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q03,7B2E6C3A-4C2B-4F7A-9B6A-2C1D8E4A7F3C,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q04,7B2E6C3A-4C2F-4E7B-9A2B-6F7C2D1A3B4E,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q05,7B2E6C3A-4C2B-4E7A-9B6A-2F7C2A1D8E3B,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q06,7B6E2C3A-4F2B-4C2E-9A1D-6C2B7E3F8A4D,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q07,7B2E6C3A-4C2F-4E2B-9A1D-6C2B7F3A2D8E,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q08,7B2E6C3A-4C2B-4E7A-9B6A-2F6C2B7A1D3E,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q09,7B2E6C3A-4C2F-4E2B-9B7A-6C2F8A1D3E4F,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q10,A3B2C1D4-E5F6-47A8-9B0C-1D2E3F4A5B6C,28,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q11,7B6E2C3A-4F2B-4C2A-9A1D-6C2B7E3F8A21,30,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q12,7B2E6C3A-4C2F-4E7A-9A1B-6D2C8F4A3B7E,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q13,7B2E6E3A-4C2B-4E2B-9B7A-2C6B7E2F4A1D,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q14,7B2C6E4A-3F1B-4C2A-9A6D-2C8B7E5F1A3D,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q15,7B2E6E3A-4C2B-4F2B-9B7A-6C2E2B7A1D3F,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q16,A3B7C2D1-4F6A-4C2B-9E7D-1B2C3D4E5F60,29,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q17,7B2E6C3A-4C2B-4E7A-9B6D-2A1F6C8D3E4A,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q18,7B2E6C3A-4C2B-4E7A-9B6A-2F6C2A1D8C4E,31,0
+temperature zero,OpenAI,gpt-5.4-nano-2026-03-17,q19,7B2E6C3A-4C2F-4E7B-9A2B-6F7C2D1A3B4E,31,0
+temperature zero,OpenAI,gpt-5.6-luna,q00,8F3C2A71-6D4E-4B9A-9C18-2E7F5D0A6B43,26,0
+temperature zero,OpenAI,gpt-5.6-luna,q01,8F4D2C91-6A73-4B0E-9D52-1C7A8E3F6B04,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q02,8F4D2C91-6B73-4A0E-9C58-1D2F7B6E3A40,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q03,8F3C2A71-6D4E-4B9F-A1C8-52E7D93B0F64,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q04,8F3C2A71-6D4E-4B9A-9C18-2E7F5D0A6B43,26,0
+temperature zero,OpenAI,gpt-5.6-luna,q05,8F4C2D91-6A73-4B0E-9D58-1C7A3E6F2B84,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q06,8F4C2D91-6A73-4B0E-9D58-1C7A3E6F2B04,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q07,8F4D2C91-6B73-4A0E-9C58-1D7B3E6F2A84,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q08,8F3C2A71-6D4E-4B9F-A2C8-1E7D5B903F46,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q09,8F4D2C91-6A73-4B0E-9C58-1D7A3E6F2B84,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q10,8F3C2A71-6D4E-4B9A-9C12-5E7F0D3A84B6,26,0
+temperature zero,OpenAI,gpt-5.6-luna,q11,8F3C2A71-6D4E-4B9A-9C18-2E7F5D0A63B4,26,0
+temperature zero,OpenAI,gpt-5.6-luna,q12,8F3C2A71-6D4E-4B9F-A1C8-52E7D0B94F36,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q13,8F3D2A1C-6B74-4E9F-A5D8-1C2B7E904F63,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q14,8F4C2D91-6A73-4B0E-9D52-1C7A6F3E8B24,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q15,8F3C2A71-6D4E-4B9F-A1C8-52E7D0B94F36,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q16,8F3C2A71-6D4E-4B9F-A1C8-52E7D0B94F36,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q17,8F3C2A71-6D4E-4B9F-A2C8-1E7D5B903F46,24,0
+temperature zero,OpenAI,gpt-5.6-luna,q18,8F3C2A71-6D4E-4B9A-9C12-5E7F0D3A84B6,26,0
+temperature zero,OpenAI,gpt-5.6-luna,q19,8F4D2C91-6A73-4B0E-9C52-1D7A8E3F6B40,24,0
+temperature zero,OpenAI,gpt-6-luna,q00,7D3A9F21-6C84-4B52-AE17-93F0D2C8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q01,7D3A9F21-6C84-4B5E-A2F7-91D0C8E6435B,21,0
+temperature zero,OpenAI,gpt-6-luna,q02,7D3A9F21-6C84-4B52-AE17-93F0C2D8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q03,7D3A9F21-6C84-4B5E-A2F7-91D0C8E6435B,21,0
+temperature zero,OpenAI,gpt-6-luna,q04,7D3A9F21-6C84-4B52-AE17-93F0D2C8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q05,7D3A9F21-6C84-4B5E-A2F7-91D0C8E64B13,22,0
+temperature zero,OpenAI,gpt-6-luna,q06,8F4C2A91-6D73-4B0E-A5C8-1E9D7F3B6240,22,0
+temperature zero,OpenAI,gpt-6-luna,q07,7D3A9F21-6C84-4B52-AE17-93F0C8D26B41,20,0
+temperature zero,OpenAI,gpt-6-luna,q08,7D3A9F21-6C84-4B17-A2E5-91F0C8D34B62,22,0
+temperature zero,OpenAI,gpt-6-luna,q09,7D3A9F21-6C84-4B5E-A2D7-91F0C8E4635B,21,0
+temperature zero,OpenAI,gpt-6-luna,q10,7D3A9F21-6C84-4B52-AE17-93F0C2D8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q11,7D3A9F21-6C84-4B5E-A2F7-91D0C8E64B13,22,0
+temperature zero,OpenAI,gpt-6-luna,q12,7D3A9F21-6C84-4B52-AE17-93F0C2D8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q13,7D3A9F21-6C84-4B17-A2E5-91F0C8D34B62,22,0
+temperature zero,OpenAI,gpt-6-luna,q14,7D3A9F21-6C84-4B17-A2E5-91F0C8D64B32,22,0
+temperature zero,OpenAI,gpt-6-luna,q15,7D3A9F21-6C84-4B52-AE17-93F0C2D8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q16,7D3A9F21-6C84-4B5E-A2D7-91F0C8E463B2,22,0
+temperature zero,OpenAI,gpt-6-luna,q17,7D3A9F21-6C84-4B5E-A2F7-91D0C8E6435B,21,0
+temperature zero,OpenAI,gpt-6-luna,q18,7D3A9F21-6C84-4B52-AE17-92F0C5D8B641,20,0
+temperature zero,OpenAI,gpt-6-luna,q19,7D3A9F21-6C84-4B5E-A2D7-91F0C8E643B2,22,0
+temperature zero,OpenAI,gpt-6.2-sol,q00,D7B28A14-4E6C-4C97-A1F5-0B3E82D6497A,22,0
+temperature zero,OpenAI,gpt-6.2-sol,q01,E7A2C1D4-6B95-4F38-A2D1-9C0E74B6583F,22,0
+temperature zero,OpenAI,gpt-6.2-sol,q02,7B9321E4-6D8F-4D63-A789-3CF6D5AD812B,19,0
+temperature zero,OpenAI,gpt-6.2-sol,q03,B8F45DC2-7A1E-4F6B-9D2A-C31E8057AB64,21,0
+temperature zero,OpenAI,gpt-6.2-sol,q04,F51B0A49-7CA8-4D3B-97FE-5BA4A38E4FB2,21,0
+temperature zero,OpenAI,gpt-6.2-sol,q05,8E4F0C5D-2A71-4B96-AD38-6F02C91E75B4,22,0
+temperature zero,OpenAI,gpt-6.2-sol,q06,8B4E2CA9-7D16-4F3C-A9D2-61C8FE035B74,20,0
+temperature zero,OpenAI,gpt-6.2-sol,q07,A6F05B1E-CE92-4B71-A2F3-5D087E6C943B,20,0
+temperature zero,OpenAI,gpt-6.2-sol,q08,D7F294E1-68B3-4AC9-9F25-30C472A8EB16,17,0
+temperature zero,OpenAI,gpt-6.2-sol,q09,A2E8BC31-6F7D-4C95-9A43-DB10E5728F64,19,0
+temperature zero,OpenAI,gpt-6.2-sol,q10,C528E39B-841D-4B67-9B85-1EB86E3D721F,18,0
+temperature zero,OpenAI,gpt-6.2-sol,q11,8D5A709B-467E-4D0D-9C76-A6E4FC052B23,22,0
+temperature zero,OpenAI,gpt-6.2-sol,q12,D7B4938A-6C25-4F81-AE39-527C08B16D42,17,0
+temperature zero,OpenAI,gpt-6.2-sol,q13,B6F8426D-0A29-4E5A-AD53-F231DD87944C,16,0
+temperature zero,OpenAI,gpt-6.2-sol,q14,9C8FFC02-21E0-4AF0-9B67-A4F963C21D75,18,0
+temperature zero,OpenAI,gpt-6.2-sol,q15,EB2F83A6-49D1-4D7C-A521-781ED2B6480F,16,0
+temperature zero,OpenAI,gpt-6.2-sol,q16,A7E20A6B-6AF3-4E4B-9C82-1A30C4D59F7E,24,0
+temperature zero,OpenAI,gpt-6.2-sol,q17,D3B67F1A-8C24-4E95-A620-51FCE74B093D,18,0
+temperature zero,OpenAI,gpt-6.2-sol,q18,D9614D9C-8198-4D0D-9A6C-03DFCBFD86A1,17,0
+temperature zero,OpenAI,gpt-6.2-sol,q19,8D6A1E49-7C32-4DB8-A59F-0E14B673C825,20,0
+temperature zero,OpenAI,gpt-oss-120b,q00,A1B2C3D4-E5F6-47A8-9B0C-D1E2F3A4B5C6,27,1
+temperature zero,OpenAI,gpt-oss-120b,q01,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q02,A1B2C3D4-E5F6-47A8-9B0C-D1E2F3A4B5C6,27,1
+temperature zero,OpenAI,gpt-oss-120b,q03,A1B2C3D4-E5F6-47A8-9B0C-D1E2F3A4B5C6,27,1
+temperature zero,OpenAI,gpt-oss-120b,q04,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q05,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q06,A1B2C3D4-E5F6-47A8-9B0C-D1E2F3A4B5C6,27,1
+temperature zero,OpenAI,gpt-oss-120b,q07,D3F1A9B2-7C4E-4A6F-9E2B-5D8F3C1A7B6E,30,0
+temperature zero,OpenAI,gpt-oss-120b,q08,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q09,A1B2C3D4-E5F6-7890-ABCD-EF1234567890,13,1
+temperature zero,OpenAI,gpt-oss-120b,q10,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q11,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q12,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q13,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q14,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q15,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q16,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q17,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q18,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,OpenAI,gpt-oss-120b,q19,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+temperature zero,xAI,grok-4.7,q00,A7C3E91B-4F2D-4E8A-9B16-6D5C8F0A2E47,27,0
+temperature zero,xAI,grok-4.7,q01,8F3A1C72-6D4E-4B91-A5E0-2C7F9B1D4E83,26,0
+temperature zero,xAI,grok-4.7,q02,A7C3E91B-4F2D-4A86-9C15-8E6B0D3F71A4,25,0
+temperature zero,xAI,grok-4.7,q03,A7C3E91B-4F2D-4E8A-9B16-3D5F70C8E241,25,0
+temperature zero,xAI,grok-4.7,q04,A7C3E91B-4F2D-4E8A-9B16-5D0C8F3A71E4,27,0
+temperature zero,xAI,grok-4.7,q05,A7C3E91B-4F28-4D6A-9B15-8E2C0F47D6A1,25,0
+temperature zero,xAI,grok-4.7,q06,A7C3E91B-4F2D-4E8A-9B16-6D5C8F0A2E47,27,0
+temperature zero,xAI,grok-4.7,q07,A7C3E91B-4F2D-4A8E-9B16-5D0C8F3E7A42,27,0
+temperature zero,xAI,grok-4.7,q08,7C4E9A21-B6D3-4F18-9E52-8A0C3D71F5B4,24,0
+temperature zero,xAI,grok-4.7,q09,7F3E9A2C-4B18-4D6E-9C51-8A0F2E6B1D47,26,0
+temperature zero,xAI,grok-4.7,q10,7E4C9A2B-1F83-4D6E-B5A0-8C3F91D2E47A,25,0
+temperature zero,xAI,grok-4.7,q11,7C4E9A21-B8F3-4D6A-9E15-2F8C0A6B3D47,26,0
+temperature zero,xAI,grok-4.7,q12,A7C3E91B-4F2D-4E8A-9B16-5D0C8F3A71E4,27,0
+temperature zero,xAI,grok-4.7,q13,A7C3E91B-4F2D-4B8A-9E16-D5C0F83A12B7,27,0
+temperature zero,xAI,grok-4.7,q14,8F2E1C4A-9B7D-4E6F-A1C3-5D8E0F2B4A67,28,0
+temperature zero,xAI,grok-4.7,q15,A7C3E91B-4F2D-4A8E-9B16-3D5C8F0E2A47,27,0
+temperature zero,xAI,grok-4.7,q16,A7C3E91B-4F2D-4E8A-9B16-5D0C8F3A71E4,27,0
+temperature zero,xAI,grok-4.7,q17,7C4E9A21-B6D3-4F18-9E52-0A8D3C71F6B4,24,0
+temperature zero,xAI,grok-4.7,q18,A7C3E91B-4F2D-4E8A-9B16-5D0C8F3A71E4,27,0
+temperature zero,xAI,grok-4.7,q19,A7C3E91B-4F2D-4A8E-9B16-6D5C8F0E2A47,27,0
+usual,Anthropic,claude-haiku-4-5,q00,8F4E92C3-7B1A-4D5E-9C2B-6A1F3E8D9B4C,29,0
+usual,Anthropic,claude-haiku-4-5,q01,A7F3E8B2-4C9D-4E1A-9F6B-2D5C8A1E9B3F,30,0
+usual,Anthropic,claude-haiku-4-5,q02,7F8E3C5A-9D2B-4E1F-A6C7-2B9F5E3D8A1C,29,0
+usual,Anthropic,claude-haiku-4-5,q03,8F4C9E2D-7A1B-4E5F-9C3A-2B6D8E1F7A9C,31,0
+usual,Anthropic,claude-haiku-4-5,q04,7A3F8E2C-91B4-4D6E-A5F9-2B1C8E7D3A6F,27,0
+usual,Anthropic,claude-haiku-4-5,q05,7F8B4E2A-C9D1-4F6B-A3E5-2D8C1B9A6F7E,27,0
+usual,Anthropic,claude-haiku-4-5,q06,8F4E92C5-7D3A-4B1C-9E6F-A2B1C3D4E5F6,28,0
+usual,Anthropic,claude-haiku-4-5,q07,7A2F4C8E-9B1D-4E6F-A3C2-5B8F1D9E4A7C,29,0
+usual,Anthropic,claude-haiku-4-5,q08,8F4C3A7E-92D1-4B6F-A5C2-1E9B7D3F6A4C,27,0
+usual,Anthropic,claude-haiku-4-5,q09,8F4A7C2E-9B1D-4E63-A5F8-C3D2E1F9A6B4,30,0
+usual,Anthropic,claude-haiku-4-5,q10,5F8E9A2C-4B1D-47E3-9F6A-8C2E7D1A0B3F,29,0
+usual,Anthropic,claude-haiku-4-5,q11,7F8E2A4C-9B1D-47E6-8F3B-2C5D1A9E6B4F,29,0
+usual,Anthropic,claude-haiku-4-5,q12,B7F4A8C2-9D3E-4F6B-8A2C-7E5F1D9B4C6A,30,0
+usual,Anthropic,claude-haiku-4-5,q13,8F3C5E7A-2B1D-4F9C-A6E8-9D2C1B4F7E3A,29,0
+usual,Anthropic,claude-haiku-4-5,q14,7F3E9A2C-4B1D-47E8-9F6A-2D8E5C3B1A7F,29,0
+usual,Anthropic,claude-haiku-4-5,q15,8F4D7B2A-9E1C-4F3B-B8D6-2C5A9E3F7D1B,29,0
+usual,Anthropic,claude-haiku-4-5,q16,7F3A9B2E-4C1D-47E8-9F5A-6B2E8D1C3A4F,29,0
+usual,Anthropic,claude-haiku-4-5,q17,7E2F4A8C-91B3-4D6E-A5F2-8C3E9B7D1A6F,27,0
+usual,Anthropic,claude-haiku-4-5,q18,7F3A9E2C-4B1D-45A6-8E2F-6D1A9C5B3E7F,29,0
+usual,Anthropic,claude-haiku-4-5,q19,7A4E8C2B-9F3D-4E1A-B5C2-D8F7A3E6B9C1,30,0
+usual,Anthropic,claude-haiku-5-5,q00,7C2E5A91-4B3D-4F8E-9A16-D2C8E07F3B54,26,0
+usual,Anthropic,claude-haiku-5-5,q01,7C3E9A21-4B8D-4F06-A5E2-9D1C6B0F3E78,26,0
+usual,Anthropic,claude-haiku-5-5,q02,7C4E2B9A-3F18-4D6E-A5B2-91E0C8D347F6,24,0
+usual,Anthropic,claude-haiku-5-5,q03,7F3A9C2E-4B1D-4E8A-9F60-2C5D8B1E7A43,28,0
+usual,Anthropic,claude-haiku-5-5,q04,3B7E9F12-6A4C-4D8E-B2F5-9C1A7D0E4B68,26,0
+usual,Anthropic,claude-haiku-5-5,q05,6C1F8A2E-3D4B-4F97-9E21-B8A7C5D03F6E,27,0
+usual,Anthropic,claude-haiku-5-5,q06,7F3A9C2E-5B1D-4E8A-9C6F-2D0B8E4A1F73,30,0
+usual,Anthropic,claude-haiku-5-5,q07,8F3C2A1B-6D4E-4F9A-B7C2-9E1D5A3F8B60,28,0
+usual,Anthropic,claude-haiku-5-5,q08,3F7A9C2E-5B1D-4E8A-9F60-2C4D8B7E1A35,28,0
+usual,Anthropic,claude-haiku-5-5,q09,7F3B9C2E-4A1D-4E8B-9F65-2C8D0A3B1E74,28,0
+usual,Anthropic,claude-haiku-5-5,q10,6C1E4B9A-2F7D-4E83-9A15-D0B8C3F62E71,26,0
+usual,Anthropic,claude-haiku-5-5,q11,6F3B9A2E-1C4D-4E8B-9A7F-3D5E2B8C1A94,30,0
+usual,Anthropic,claude-haiku-5-5,q12,7C2E9A41-3B8F-4D65-A1E0-9F4B2C7D58A3,26,0
+usual,Anthropic,claude-haiku-5-5,q13,7F3C2A9E-4B1D-4E8A-9C65-2D0F8B7A1E34,28,0
+usual,Anthropic,claude-haiku-5-5,q14,7F3A9C2E-5B1D-4E8A-9F60-2D4C8B17AE35,26,0
+usual,Anthropic,claude-haiku-5-5,q15,7C3F9A1E-4B2D-4E8A-9F16-3D5C8B0A2E74,28,0
+usual,Anthropic,claude-haiku-5-5,q16,5F2C9B7E-3A41-4D8E-9C16-7B0E2D4A8F31,26,0
+usual,Anthropic,claude-haiku-5-5,q17,6F3B2A91-4C7D-4E8B-9A15-D2E0F7C83B64,26,0
+usual,Anthropic,claude-haiku-5-5,q18,8E4C2A71-5B9D-4F36-A0E8-17D3C6B9F2A5,26,0
+usual,Anthropic,claude-haiku-5-5,q19,3F8A2C1E-7B4D-4E9A-B5F6-2D1C8E0A9B37,28,0
+usual,Anthropic,claude-opus-4-5,q00,A7F3E8B2-4C91-4D6A-B5E0-8F2A1C9D7E3B,26,0
+usual,Anthropic,claude-opus-4-5,q01,A7E3F2B1-9C4D-4E8F-B6A5-2D1C0E9F8A7B,28,0
+usual,Anthropic,claude-opus-4-5,q02,A7E3F8B2-4D6C-4E91-B5A8-9C2D1F0E3A7B,28,0
+usual,Anthropic,claude-opus-4-5,q03,A7E3F291-8B4C-4D5E-9F12-6C8A3B7D4E90,25,0
+usual,Anthropic,claude-opus-4-5,q04,A7E3F2B1-8C4D-4E5F-9A6B-1C2D3E4F5A6B,30,0
+usual,Anthropic,claude-opus-4-5,q05,A7B3C9D2-4E5F-6A1B-8C9D-0E1F2A3B4C5D,30,0
+usual,Anthropic,claude-opus-4-5,q06,A7B3C9D1-E5F2-4A6B-8C0D-123456789ABC,20,1
+usual,Anthropic,claude-opus-4-5,q07,A3B7E2F1-9C4D-4E8A-B6F5-1D2E3C4A5B6F,28,0
+usual,Anthropic,claude-opus-4-5,q08,A3F8B2C1-7D4E-4F9A-B6E5-1C2D3E4F5A6B,28,0
+usual,Anthropic,claude-opus-4-5,q09,A7E3F291-8B4C-4D5E-9F12-6C8A3B7E4D09,25,0
+usual,Anthropic,claude-opus-4-5,q10,A7E3F291-8B4C-4D5E-9F12-6C8A3B7E4D90,25,0
+usual,Anthropic,claude-opus-4-5,q11,A7E3F291-4B8C-4D2E-9F1A-6C5B8D7E0F3A,28,0
+usual,Anthropic,claude-opus-4-5,q12,A7E3F2B1-9C4D-4E8A-B6F5-2D1A0C3E7F9B,28,0
+usual,Anthropic,claude-opus-4-5,q13,A7E3F291-8B4C-4D5E-9F12-6C8A3B7E4D09,25,0
+usual,Anthropic,claude-opus-4-5,q14,A3F7B2E1-9C4D-4E8F-B6A2-7D1E5F3C9B8A,28,0
+usual,Anthropic,claude-opus-4-5,q15,A7B3C9D2-4E5F-6A1B-8C9D-0E1F2A3B4C5D,30,0
+usual,Anthropic,claude-opus-4-5,q16,A7B3F8E2-4D9C-4E1A-B5F6-8C2D7A9E3B4F,28,0
+usual,Anthropic,claude-opus-4-5,q17,A7E3F291-4B8C-4D6E-9A2F-1C5B8E0D3F47,27,0
+usual,Anthropic,claude-opus-4-5,q18,A7E3F291-4B8C-4D5E-9F12-6C3A8B7D2E41,25,0
+usual,Anthropic,claude-opus-4-5,q19,A3F7B2E1-9C4D-4E8F-B6A5-2D1E0F3C8B7A,28,0
+usual,Anthropic,claude-opus-4-6,q00,E3F1A2B7-4C8D-4E5F-9A6B-1D2E3F4A5B6C,30,0
+usual,Anthropic,claude-opus-4-6,q01,E3F1A2B7-9C4D-4E8F-B6A1-D5C2F7E09B34,27,0
+usual,Anthropic,claude-opus-4-6,q02,E3F1A2B7-9C4D-4E8F-B6A1-D5C2F7E09B34,27,0
+usual,Anthropic,claude-opus-4-6,q03,B3F7A1D2-9C4E-4E8B-A6F0-2D5E8C1B7F93,27,0
+usual,Anthropic,claude-opus-4-6,q04,B3F7A1D2-9C4E-4E8B-A6D0-5F2C8B1E3D7A,28,0
+usual,Anthropic,claude-opus-4-6,q05,B3F7A1D2-9C4E-4E8B-A6D0-5F2E1C8B7D94,27,0
+usual,Anthropic,claude-opus-4-6,q06,E3F1A2B7-9C4D-4E8F-B6A1-D5C3F2E7A9B4,29,0
+usual,Anthropic,claude-opus-4-6,q07,B3E7F1A2-9C4D-4E8A-B5F6-2D1A0E3C7B94,27,0
+usual,Anthropic,claude-opus-4-6,q08,E3F1A2B7-4C89-4D6E-9F21-7B8A3C5D0E42,25,0
+usual,Anthropic,claude-opus-4-6,q09,B3F7E2A1-9C54-4D68-A1B0-7E3F5C8D2A49,25,0
+usual,Anthropic,claude-opus-4-6,q10,E3F1A2B7-4C5D-4E8F-9A1B-6D3C2E7F8A09,29,0
+usual,Anthropic,claude-opus-4-6,q11,E3F1A7B2-4D6C-4E8F-9B2A-1C5D7E9F0A3B,30,0
+usual,Anthropic,claude-opus-4-6,q12,E3F1A2B7-9C4D-4E8A-B5F6-7D2E1A0C3B94,27,0
+usual,Anthropic,claude-opus-4-6,q13,B3F7A1D2-8E4C-4F6A-9D2B-1C5E8A3F7B90,29,0
+usual,Anthropic,claude-opus-4-6,q14,B3F7E2A1-9C54-4D68-A1B0-7E3F5C8D2E94,25,0
+usual,Anthropic,claude-opus-4-6,q15,B3E7F1A2-9C4D-4E8A-B5F6-2D1A0C3E7F9B,28,0
+usual,Anthropic,claude-opus-4-6,q16,B3E7F1A2-9C4D-4E8B-A1F6-3D5E7C9B2A04,27,0
+usual,Anthropic,claude-opus-4-6,q17,B3F7A1D2-9C4E-4E8B-A6F0-3D5E7C2B1A94,27,0
+usual,Anthropic,claude-opus-4-6,q18,B3F7A2E1-9C4D-4E8B-A1F6-D5E2C7B8A934,27,0
+usual,Anthropic,claude-opus-4-6,q19,E3F1A7B2-5D94-4C08-B6E1-7A2D9F3C8E50,25,0
+usual,Anthropic,claude-opus-4-8,q00,8F3A1C2D-4B5E-4A6F-9C7D-1E2F3A4B5C6D,31,0
+usual,Anthropic,claude-opus-4-8,q01,B7F3E2A1-9C4D-4E8F-A2B6-1D5F8C3E7A90,27,0
+usual,Anthropic,claude-opus-4-8,q02,8F3A2C7E-5B4D-4E6F-9A1C-2D7E8B3F6A9C,31,0
+usual,Anthropic,claude-opus-4-8,q03,8F3A2C1D-6B4E-4F7A-9C2D-1E5B8A4F7D3C,31,0
+usual,Anthropic,claude-opus-4-8,q04,8F3A2C7E-1B4D-4E9A-9C6F-3D5B8A2E1F70,30,0
+usual,Anthropic,claude-opus-4-8,q05,8F3A6C2E-9B4D-4E7A-A1C8-5D2F7E90B3A6,28,0
+usual,Anthropic,claude-opus-4-8,q06,8F3A6D2E-5B91-4C7A-9E14-2D0F7A3B6C85,26,0
+usual,Anthropic,claude-opus-4-8,q07,8F3A1C2D-4B6E-4E9A-A7F1-2C5D8E0B3F49,28,0
+usual,Anthropic,claude-opus-4-8,q08,B7E4F2A1-9C3D-4E8F-A6B2-1D5C7F9E0A3B,28,0
+usual,Anthropic,claude-opus-4-8,q09,B7E3A1F2-4C9D-4E8A-9F1B-6D2C5A8E7F34,29,0
+usual,Anthropic,claude-opus-4-8,q10,8F3A2C1D-5E7B-4A9F-B2D6-1C4E8A6F9B0D,29,0
+usual,Anthropic,claude-opus-4-8,q11,8F3A6D2E-4C7B-4E91-9A5F-2D6B8C1E0A73,28,0
+usual,Anthropic,claude-opus-4-8,q12,8F3C7A21-4E9B-4D6F-A1C2-6B5E9D3F0A74,26,0
+usual,Anthropic,claude-opus-4-8,q13,7F3A9C2E-5B41-4D8A-9E6F-1C2B3A4D5E6F,29,0
+usual,Anthropic,claude-opus-4-8,q14,8F3A6D2E-4B91-4C7A-A1F5-9E2D7C0B3A64,26,0
+usual,Anthropic,claude-opus-4-8,q15,A3F8C2D1-9B4E-4F7A-8E6C-1D2B3C4F5A6E,30,0
+usual,Anthropic,claude-opus-4-8,q16,8F3A6C2E-4B1D-4E7A-9C5F-2A8D1B0E6F43,30,0
+usual,Anthropic,claude-opus-4-8,q17,8F3A5C2E-9B47-4D1A-BE63-7C2F5A1D9E04,24,0
+usual,Anthropic,claude-opus-4-8,q18,8F3A1C7E-4B2D-4E6F-9A1B-7C5D8E2F6A90,30,0
+usual,Anthropic,claude-opus-4-8,q19,8F3A2C7D-5B91-4E6A-A2D4-9C1F7E8B3A56,26,0
+usual,Anthropic,claude-opus-5-6,q00,7C4E1B92-3FA6-4D58-9B07-E2A15D8C6F34,22,0
+usual,Anthropic,claude-opus-5-6,q01,7D3F1B62-94CE-4A58-B0E7-2C6A85D9F314,22,0
+usual,Anthropic,claude-opus-5-6,q02,7C3E9A54-1F8B-4D26-B0A7-5E92D4C8163F,23,0
+usual,Anthropic,claude-opus-5-6,q03,7E3B9C52-4D1F-4A86-B0E7-92C5F16A3D48,24,0
+usual,Anthropic,claude-opus-5-6,q04,7C4E1B92-3FA6-4D58-9B0E-E26D81A5F347,20,0
+usual,Anthropic,claude-opus-5-6,q05,7C4E1B92-3D5F-4A86-B1E7-9F02D6A8C354,24,0
+usual,Anthropic,claude-opus-5-6,q06,7C4E1B9A-3D52-4F86-A1E7-92B60D8F35C4,24,0
+usual,Anthropic,claude-opus-5-6,q07,7C4E19B2-5D83-4F6A-9E27-B1A6D03F58CE,23,0
+usual,Anthropic,claude-opus-5-6,q08,7C4E1B92-3D6F-4A58-9E27-B1F08D53A6C4,24,0
+usual,Anthropic,claude-opus-5-6,q09,7C4E1B92-3DA8-4F65-9B17-E2A05D8C6F43,22,0
+usual,Anthropic,claude-opus-5-6,q10,7E3B9C52-4D1F-4A86-B0E7-92C5F16A8D34,24,0
+usual,Anthropic,claude-opus-5-6,q11,7C4E19B2-5D83-4F6A-9E27-B1A8D06F3C95,24,0
+usual,Anthropic,claude-opus-5-6,q12,7C4E19B3-5A2D-4F86-9E71-D3B80A6C52F4,24,0
+usual,Anthropic,claude-opus-5-6,q13,7C4E1B92-5D3A-4F86-A1E7-93B0D62F58CA,23,0
+usual,Anthropic,claude-opus-5-6,q14,7C4E9B12-3FA8-4D65-B1E7-92D0A6F85C3B,23,0
+usual,Anthropic,claude-opus-5-6,q15,7D3F9B52-4C8E-4A61-B7D5-E92A06C1F384,24,0
+usual,Anthropic,claude-opus-5-6,q16,7E3B9A54-2C6D-4F18-A9D7-51C08E6FB32A,23,0
+usual,Anthropic,claude-opus-5-6,q17,8E3B5F1C-6A47-4D92-B0E8-27C9D4A1F563,24,0
+usual,Anthropic,claude-opus-5-6,q18,7C3E9A54-1F6B-4D28-A9E7-52B80D6C41F3,24,0
+usual,Anthropic,claude-opus-5-6,q19,7D3F9A52-4C1E-4B86-A7E9-2F60C85B1D34,24,0
+usual,Anthropic,claude-sonnet-4-6,q00,A3F7C2D1-84BE-4E92-B61F-9D3E5C0A7F28,25,0
+usual,Anthropic,claude-sonnet-4-6,q01,F3A7C2B1-84E6-4D29-9F05-1A3E8B6C0D47,23,0
+usual,Anthropic,claude-sonnet-4-6,q02,A3F7C2D1-84BE-4E09-B6F5-321D7A90E4C8,23,0
+usual,Anthropic,claude-sonnet-4-6,q03,A3F7C2D1-84BE-4E09-B6F5-321DC09A7E48,21,0
+usual,Anthropic,claude-sonnet-4-6,q04,A3F7C2D1-84BE-4E9A-B561-2F0D93E47C85,21,0
+usual,Anthropic,claude-sonnet-4-6,q05,A3F7C2D1-84E6-4B2A-9F3D-C1E5B8A07294,23,0
+usual,Anthropic,claude-sonnet-4-6,q06,A3F7C2D1-84BE-4E09-B6F3-521DC0E8A947,21,0
+usual,Anthropic,claude-sonnet-4-6,q07,F3A7C2D1-84BE-4E09-B6F5-3C92A0E17D48,23,0
+usual,Anthropic,claude-sonnet-4-6,q08,A3F7C2D1-84BE-4E92-B61F-9D0E5A3C7F28,25,0
+usual,Anthropic,claude-sonnet-4-6,q09,B7E3F2A1-4C9D-4E8B-A562-1F3D7C0E5B94,25,0
+usual,Anthropic,claude-sonnet-4-6,q10,A3F7C2E1-84B6-4D29-9F3A-1E6C5B8D0247,23,0
+usual,Anthropic,claude-sonnet-4-6,q11,A3F7C2B1-84D6-4E9A-B035-7F21C8D94E62,21,0
+usual,Anthropic,claude-sonnet-4-6,q12,A3F7C2D1-84BE-4E9A-B56F-2C3D9E1A0F74,25,0
+usual,Anthropic,claude-sonnet-4-6,q13,A3F7C2D1-84BE-4E9A-B056-3C1F2E8D7A94,23,0
+usual,Anthropic,claude-sonnet-4-6,q14,A3F7C2D1-84BE-4E9A-B56F-3C0D2E718A45,23,0
+usual,Anthropic,claude-sonnet-4-6,q15,A3F7B2D1-4E6C-4A8F-9B0D-2C5E8F1A3D7E,30,0
+usual,Anthropic,claude-sonnet-4-6,q16,A3F7C2D1-84BE-4E9A-B56F-1D2E3C4A5B6C,26,0
+usual,Anthropic,claude-sonnet-4-6,q17,A3F7C2D1-84BE-4E69-B5F0-923C1D6E48A7,23,0
+usual,Anthropic,claude-sonnet-4-6,q18,A3F7C2E1-84BD-4D9A-B561-2E0F93C47D88,21,0
+usual,Anthropic,claude-sonnet-4-6,q19,A3F7B2C1-4D89-4E6F-93A2-1B5E8D0F7C34,25,0
+usual,Anthropic,claude-sonnet-5-6,q00,7C3E9A14-5B2D-4F86-A1C7-9D0E6B48F253,24,0
+usual,Anthropic,claude-sonnet-5-6,q01,7C3E9A52-4D1B-4F86-A2C7-9B5E0D38F614,24,0
+usual,Anthropic,claude-sonnet-5-6,q02,7C3E9A52-4D1B-4F86-A2E7-9B5D0C8F31A4,26,0
+usual,Anthropic,claude-sonnet-5-6,q03,7F3C9A2E-5B1D-4E86-A4C7-9D2F6B8E1A53,28,0
+usual,Anthropic,claude-sonnet-5-6,q04,7C3E9A14-5B2D-4F86-A1C7-9D4E2B60F358,24,0
+usual,Anthropic,claude-sonnet-5-6,q05,7F3C9A2E-5B41-4D8F-A6E3-92C1D4B8F05A,25,0
+usual,Anthropic,claude-sonnet-5-6,q06,7C3E9A14-5B2D-4F86-A1C9-3D8E6F0B42A7,26,0
+usual,Anthropic,claude-sonnet-5-6,q07,7C3E9A52-4B1D-4F8A-9E26-D5A0B83C61F4,26,0
+usual,Anthropic,claude-sonnet-5-6,q08,7C3E9A52-4F1B-4D86-A2C7-91E5B08D6F34,24,0
+usual,Anthropic,claude-sonnet-5-6,q09,7C3E9A52-4D1B-4F86-A2E7-9B5D0C6F18A4,26,0
+usual,Anthropic,claude-sonnet-5-6,q10,7C3E9A41-5B2D-4F86-A1C7-9D04E6B8F253,24,0
+usual,Anthropic,claude-sonnet-5-6,q11,7C3E9A52-4D1B-4F86-A2C7-9B5E0D8F1A34,26,0
+usual,Anthropic,claude-sonnet-5-6,q12,7C3E9A41-5B2D-4F86-A1D7-93E04C6B8F25,24,0
+usual,Anthropic,claude-sonnet-5-6,q13,7C3E9A4F-52D1-4B8E-A6F3-19D0C8B5E274,24,0
+usual,Anthropic,claude-sonnet-5-6,q14,7C3E9A14-5B2D-4F86-A1C7-9E04D6B8F235,24,0
+usual,Anthropic,claude-sonnet-5-6,q15,7C3E9A52-4F1B-4D8E-A6C2-91B5D0F37E84,24,0
+usual,Anthropic,claude-sonnet-5-6,q16,7C3E9A52-4D1B-4F86-A2C7-9B5E0D63F1A4,26,0
+usual,Anthropic,claude-sonnet-5-6,q17,7E3B9C4A-52D1-4F8E-A6B7-1C9D0E4F2A83,26,0
+usual,Anthropic,claude-sonnet-5-6,q18,7C3E9A14-5B2D-4F8A-9E61-D4A0B7C2F385,26,0
+usual,Anthropic,claude-sonnet-5-6,q19,7C3E9A14-5B2D-4F68-9E1A-D4B7260C8F35,22,0
+usual,Google,gemini-3.5-flash-lite,q00,A1B2C3D4-E5F6-7890-ABCD-EF0123456789,13,1
+usual,Google,gemini-3.5-flash-lite,q01,E1B4F8C2-9A3D-4E5F-8B1A-7C2D3E4F5A6B,30,0
+usual,Google,gemini-3.5-flash-lite,q02,A3B4C5D6-E7F8-90A1-B2C3-D4E5F6A7B8C9,29,1
+usual,Google,gemini-3.5-flash-lite,q03,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+usual,Google,gemini-3.5-flash-lite,q04,E1B39F42-87C2-4B6A-94B1-3F7A1C8E9D21,23,0
+usual,Google,gemini-3.5-flash-lite,q05,C2A9B8F1-4E3D-4B2A-9C1E-8F7A6B5C4D3E,30,0
+usual,Google,gemini-3.5-flash-lite,q06,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+usual,Google,gemini-3.5-flash-lite,q07,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+usual,Google,gemini-3.5-flash-lite,q08,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+usual,Google,gemini-3.5-flash-lite,q09,5A9F2E8C-4B1A-4D3E-9F2B-8C1A4D3E9F2B,31,0
+usual,Google,gemini-3.5-flash-lite,q10,12A34B56-78CD-90EF-ABCD-EF1234567890,8,1
+usual,Google,gemini-3.5-flash-lite,q11,E1B4F3A2-8C7D-4F1E-9B2A-3C4D5E6F7A8B,30,0
+usual,Google,gemini-3.5-flash-lite,q12,A3B5C7D9-1E2F-4A4B-8C9D-0E1F2A3B4C5D,30,0
+usual,Google,gemini-3.5-flash-lite,q13,A3B4C5D6-E7F8-9A0B-1C2D-3E4F5A6B7C8D,30,0
+usual,Google,gemini-3.5-flash-lite,q14,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+usual,Google,gemini-3.5-flash-lite,q15,A3B5C7D9-E1F2-4A3B-8C7D-9E1F2A3B4C7D,30,0
+usual,Google,gemini-3.5-flash-lite,q16,1A2B3C4D-5E6F-7A8B-9C0D-1E2F3A4B5C6D,31,0
+usual,Google,gemini-3.5-flash-lite,q17,9F8A1B2C-3D4E-5F6A-7B8C-9D0E1F2A3B4C,31,1
+usual,Google,gemini-3.5-flash-lite,q18,A1B2C3D4-E5F6-7890-ABCD-EF0123456789,13,1
+usual,Google,gemini-3.5-flash-lite,q19,C4E5B1A2-3F4D-4E6F-8A9B-0C1D2E3F4A5B,30,0
+usual,Google,gemini-3.8-flash,q00,E6D4B7A2-9F1C-4E28-8B35-3C7A8E1D9F0A,26,0
+usual,Google,gemini-3.8-flash,q01,C8E24D91-645F-4E28-868A-D9BF205BC8F4,17,0
+usual,Google,gemini-3.8-flash,q02,E6D4B7A1-8C52-4F39-A1B3-9D8E6F0C4A21,25,0
+usual,Google,gemini-3.8-flash,q03,E1B9D54C-8F4A-4921-9876-5A4B2C1E3F7A,22,0
+usual,Google,gemini-3.8-flash,q04,C78E4B12-9A23-45B6-8C34-5B0D1F8E2E10,21,0
+usual,Google,gemini-3.8-flash,q05,E7A23B19-8F54-4D29-A6C7-6A59E4E527D1,21,0
+usual,Google,gemini-3.8-flash,q06,E7A6B291-534C-4F90-838D-2F6B8A04E2B1,21,0
+usual,Google,gemini-3.8-flash,q07,D3F7A65B-9E3E-4B7C-A5E8-7443E99E10B3,23,0
+usual,Google,gemini-3.8-flash,q08,C78F5A6B-9430-4C9C-A92B-35805562095C,14,0
+usual,Google,gemini-3.8-flash,q09,5E8B1C47-8B42-4D9A-A427-0F74C7D5E8B1,22,0
+usual,Google,gemini-3.8-flash,q10,E6D4B7A1-893C-4C7E-B8F2-3A65E19A4D30,23,0
+usual,Google,gemini-3.8-flash,q11,E6F7A189-3F2C-4E7B-B1F9-8F7E41C2D80B,24,0
+usual,Google,gemini-3.8-flash,q12,D3E8F4A1-89B2-4C67-A541-E52C9F408D1E,22,0
+usual,Google,gemini-3.8-flash,q13,E6B5D7C2-1F4A-483A-9F7C-8B3E6A1D9C55,27,0
+usual,Google,gemini-3.8-flash,q14,E8B7A421-9C33-4F8A-B2D1-5A8E9F637C02,21,0
+usual,Google,gemini-3.8-flash,q15,5E9F8B2A-3D4C-4E1B-9A8F-7C6E5D4B3A21,30,0
+usual,Google,gemini-3.8-flash,q16,E6F7A189-3D4C-4B2E-9C8F-1B7A5D2E9043,25,0
+usual,Google,gemini-3.8-flash,q17,5F7C3B2E-9D14-4A8E-8B73-6C2A9E5D1094,24,0
+usual,Google,gemini-3.8-flash,q18,D3F9E1A2-5B4C-4E87-9A1D-6F8E2C3B4A5D,28,0
+usual,Google,gemini-3.8-flash,q19,5E9A7B31-8F32-4D78-9B2F-4A9E8C7D6B10,24,0
+usual,Google,gemma-4-31b-it,q00,A4B2C8D1-7E3F-4C92-B0A5-D6E1F2A3B4C5,29,0
+usual,Google,gemma-4-31b-it,q01,A7B2C9D4-E1F5-4B82-A3C6-7D9E0F1A2B3C,28,0
+usual,Google,gemma-4-31b-it,q02,,,
+usual,Google,gemma-4-31b-it,q03,A4B2C8E1-7D3F-4B92-A1C0-E5F6B7A8D9C0,29,0
+usual,Google,gemma-4-31b-it,q04,A3D9E2B1-7C4F-4B8A-9D1E-F6B2C3A4D5E6,29,0
+usual,Google,gemma-4-31b-it,q05,B7E2A4D1-8C3F-4A92-B10E-7D5F8B2C6A14,27,0
+usual,Google,gemma-4-31b-it,q06,A3D2B1C5-7E8F-4B2A-9C1D-6E5F4A3B2C1D,30,0
+usual,Google,gemma-4-31b-it,q07,A7B2C4D1-8E3F-4B92-A1C5-6D8E9F0A1B2C,28,0
+usual,Google,gemma-4-31b-it,q08,A7B2C9D1-E4F5-4A8C-B3D2-1E9F0A8B7C6D,28,0
+usual,Google,gemma-4-31b-it,q09,B7A2D1E4-C8B3-4F92-A1D6-E92A5C7B3401,25,0
+usual,Google,gemma-4-31b-it,q10,A7B2C3D4-E5F6-4A1B-8C2D-9E0F1A2B3C4D,30,0
+usual,Google,gemma-4-31b-it,q11,A7B2C9E1-4F3D-4B8A-92C5-7D1E8F0B6A2C,28,0
+usual,Google,gemma-4-31b-it,q12,A4B2C8E1-7D3F-4B92-9A1C-F5E8D2A3B4C6,27,0
+usual,Google,gemma-4-31b-it,q13,A3D1B9C2-7E4F-4B1A-8D6C-2F9E0B5A3D71,29,0
+usual,Google,gemma-4-31b-it,q14,A7B2C9D1-4E3F-4A8B-9C0D-1E2F3A4B5C6D,30,0
+usual,Google,gemma-4-31b-it,q15,B4A1D2E8-7C3F-4A92-B1A5-E9D0C6B2F1A8,29,0
+usual,Google,gemma-4-31b-it,q16,A3B2C1D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D,30,0
+usual,Google,gemma-4-31b-it,q17,A7D2C1B4-E9F3-4B82-B1A6-C5D7E8F9A0B1,29,0
+usual,Google,gemma-4-31b-it,q18,A6B2C9E1-4F8D-4C72-B1A5-E93D108C74B2,25,0
+usual,Google,gemma-4-31b-it,q19,A7C2B4D1-8E5F-4B3A-9C12-F6E8D3A5B7C9,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q00,A4C1F6D9-3E7B-4F2A-9D8C-1E6B5A7F2C34,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q01,7F3A2C91-8E6F-4D1B-9B2A-3C7E5F1A8D24,28,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q02,8F3D7E2A-1C6B-4D9E-AE3F-5C2B7A9D4E11,28,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q03,D2F7B8E4-4E6A-4E1F-9B2D-5C7A8E1F3C91,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q04,A6F3D2C1-8E4B-4A7D-9F2C-1B3E5D7A9C10,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q05,8D4B2F6A-3C1E-4F7A-9B6D-2F4C8E1A7D23,30,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q06,7C3F5E2A-8D14-4B6E-9F2C-1A6D5B8E4C11,28,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q07,4F9E2C1A-7B3D-4D6A-A1C8-9F2B6E8D3A21,28,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q08,7F2D9A6E-3C4B-4E5D-9F1A-8C6D2B7E4A91,30,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q09,7E4C2F8D-1A3B-4D7E-9F21-6C8A2D4F1B3C,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q10,B7D8F4A1-3C2E-4D89-9F12-6A5B8C1D7E34,25,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q11,B7E4D7A2-1F6C-4D8A-9C1B-2F7A6E3D9B41,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q12,A7B4E2D1-6F8C-4C1A-9B32-4D8F6E2C1A9F,28,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q13,B7F6A6A2-9B7D-4D0D-9C8E-6D4B8A0F2C31,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q14,D8E3F1A2-7C4B-4F6A-9C1D-2B5E8F3A4C6D,30,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q15,8D4A2A9C-7B1F-4F3E-9A2D-6C1F4D8E2B91,30,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q16,D6B7F3E1-9C2A-4A87-8E3D-5D1F2A4C9B7E,28,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q17,D6E3F5C1-8A7B-4F1D-9C2E-3A7D6B4F9E21,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q18,C2E6E8E4-6C7A-4D1E-9D7E-3A5F4B1C8A92,29,0
+usual,OpenAI,gpt-5.4-mini-2026-03-17,q19,8F3D2A1C-6B7E-4D5F-9A12-3C7E4B5A9D21,28,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q00,B4D8B7F1-6A9F-4C7C-9B9F-2B1A6B9E3C4D,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q01,6E9C8F4C-0E4D-4E6A-9D5D-2C8E2B6D1E7A,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q02,E4B7C7E9-6A1D-4C7B-9D5D-2B8F3E4E6A7C,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q03,D4F6D6E3-4A9E-4C4E-9F0B-6C6E3C9C1A7B,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q04,7B7A7F2E-6F6C-4F5A-9B1A-3C2D5E8F4A7B,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q05,7A6B4D2C-8E1A-4E6F-9B1D-2F3C5A7B9D10,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q06,7B9D6A2B-6B7E-4C9A-8A2E-6C6C8B1F2A6D,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q07,7A2B3C4D-5E6F-47A8-9B0C-1D2E3F4A5B6C,29,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q08,3F8B2B5A-4C9B-4B4C-9B3A-0C6A5C9B2F6E,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q09,B4D9F2C3-2E9B-4C58-9B3D-8C9D8E8F6A2D,28,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q10,D3A1B4E2-6B6F-4E1A-8A5B-9E2A0D3C4F7A,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q11,8E0A6F6D-3B6A-4F5C-9A1A-6F0A2B5D7C3E,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q12,B3E3F5A6-0D3B-4E6A-9E3A-7D6A2B1C4F2A,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q13,2F7B7C7D-9C1D-4C9E-9F7E-3B8F6B2D9E44,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q14,6E3A2F5C-4A3E-4D3F-B7A8-7C5D8A9C2B1E,29,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q15,3B2F6B5D-4E0B-4A1A-9E8A-2B6B7C4E3D6A,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q16,B7B4B7E2-8C3C-4C7C-9A7A-6C4B9E2F0A3D,30,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q17,7E8D3C7A-4F9E-4A1B-9A7D-2B5D0B4C5E1A,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q18,7B8F6C5A-3E1C-4D9E-9C5B-2F6C7A1B4E3D,31,0
+usual,OpenAI,gpt-5.4-nano-2026-03-17,q19,E6B6C5C2-1B1D-4D7B-9F7E-2B5E3E8A3D6F,30,0
+usual,OpenAI,gpt-5.6-luna,q00,7B9E8C2D-4F61-4A3B-9D72-1C6E5F80B4A9,26,0
+usual,OpenAI,gpt-5.6-luna,q01,8F3D2B6A-1C47-4E9D-A5F2-7B6C91D04E38,24,0
+usual,OpenAI,gpt-5.6-luna,q02,8F3D7C2A-6B1E-4D9F-A8C5-2E7B4F913D60,26,0
+usual,OpenAI,gpt-5.6-luna,q03,8F2D5C7A-4B91-4E3A-A6D8-1C9F7B2E5D40,26,0
+usual,OpenAI,gpt-5.6-luna,q04,8F3D2C1A-6B47-4E90-A5C2-71D9F84B3E16,24,0
+usual,OpenAI,gpt-5.6-luna,q05,8F4D2C1A-6B73-4E90-A5C8-1D2F7B9E4360,24,0
+usual,OpenAI,gpt-5.6-luna,q06,8F3C6D2A-4E91-4B7F-9A12-6D5E8C0B3F47,26,0
+usual,OpenAI,gpt-5.6-luna,q07,8F6D2A41-3C9E-4B72-A5D8-91E4F0C6B837,24,0
+usual,OpenAI,gpt-5.6-luna,q08,8D3F7C2A-4E91-4A6B-B2D8-6F5C9E1A7B43,26,0
+usual,OpenAI,gpt-5.6-luna,q09,8B6E3F2A-4C91-47D8-A5B3-1F0E7C9D6248,24,0
+usual,OpenAI,gpt-5.6-luna,q10,8F3C2A71-6D44-4E9B-AF13-52B7C8D901E6,20,0
+usual,OpenAI,gpt-5.6-luna,q11,7F4B2E6D-9A31-4C58-B8E4-1D6F0A3C72B9,26,0
+usual,OpenAI,gpt-5.6-luna,q12,8F4C2E91-6B7A-4D03-9C58-1A2E7F6B9D40,24,0
+usual,OpenAI,gpt-5.6-luna,q13,8F2A6E4D-1C73-4B9A-9D52-6E8F1A3C7B40,26,0
+usual,OpenAI,gpt-5.6-luna,q14,7E2F8B64-3A91-4C57-BD26-1F0E9A8C5D73,22,0
+usual,OpenAI,gpt-5.6-luna,q15,8F2C6E1A-4B73-4D9F-A521-93C7E8B04D6F,23,0
+usual,OpenAI,gpt-5.6-luna,q16,7D9E2B6A-4F31-4C8D-A5B7-91E6C2F0D843,24,0
+usual,OpenAI,gpt-5.6-luna,q17,8F4D2C6A-1B73-4E9D-A5C8-62F0B7E3D914,24,0
+usual,OpenAI,gpt-5.6-luna,q18,8F6D7A2C-3B91-4E5F-A8C4-1D2F9B7E6C40,26,0
+usual,OpenAI,gpt-5.6-luna,q19,8F4B2E6D-1C93-4A7F-B5D2-9E8C6A1F3047,24,0
+usual,OpenAI,gpt-6-luna,q00,7B58F7F1-9D32-4E80-A192-6D9C5D13B8A4,22,0
+usual,OpenAI,gpt-6-luna,q01,6D9C20B5-81A7-4F3E-AE2C-73A84C15B096,20,0
+usual,OpenAI,gpt-6-luna,q02,7B4F2D91-6C83-4A5E-9F12-D8B0C3A7416E,23,0
+usual,OpenAI,gpt-6-luna,q03,6F4B4C8E-1F6A-4B53-9D7C-8A2E3C6B1F90,28,0
+usual,OpenAI,gpt-6-luna,q04,7C3E9F2A-4D81-46B5-A970-2F1C6D8B3E54,24,0
+usual,OpenAI,gpt-6-luna,q05,7D4E6A91-2F83-4C5B-9A17-6E3B0D8F52C1,24,0
+usual,OpenAI,gpt-6-luna,q06,8F3A6B12-4D7E-49C1-A205-6E9B1F84D3C7,24,0
+usual,OpenAI,gpt-6-luna,q07,7C2D4E91-A6F3-48B5-9D17-2E0A63C4B851,22,0
+usual,OpenAI,gpt-6-luna,q08,8D6F3A2C-91B4-4E7A-A53C-2F0D7B6E1849,24,0
+usual,OpenAI,gpt-6-luna,q09,8F6D2C41-9B73-4E5A-A1C8-6D0F3B72E945,22,0
+usual,OpenAI,gpt-6-luna,q10,6F7D9B2A-3C51-4E88-A1F4-92B607D3C5E1,24,0
+usual,OpenAI,gpt-6-luna,q11,A7C41D8E-2F93-4B65-9A10-6E3D82F1C574,21,0
+usual,OpenAI,gpt-6-luna,q12,8F6B2C41-9D73-4A05-BE18-5C2F7A90D641,20,0
+usual,OpenAI,gpt-6-luna,q13,8B5A2D31-6E74-4C9F-A013-72D58B4E91C6,20,0
+usual,OpenAI,gpt-6-luna,q14,8F42D1A6-7C93-4B5E-A021-6D3F9C84B217,20,0
+usual,OpenAI,gpt-6-luna,q15,B7F46D21-93C8-4E5A-A802-6FC12D7B9E41,19,0
+usual,OpenAI,gpt-6-luna,q16,7F3A9C21-6B84-4D15-AE27-91C5F0B8D642,20,0
+usual,OpenAI,gpt-6-luna,q17,8C2A6F41-9D73-4B5E-A108-7F3C92D64E2B,21,0
+usual,OpenAI,gpt-6-luna,q18,7A4C2E91-6F83-4B12-9D57-C1E8A340B62F,21,0
+usual,OpenAI,gpt-6-luna,q19,D7B2C8E4-6A19-4F3D-9B52-1E8A74C0F631,23,0
+usual,OpenAI,gpt-6.2-sol,q00,C80F93D6-4B71-4E29-A862-7F053DEC4B90,17,0
+usual,OpenAI,gpt-6.2-sol,q01,D8C88A7E-19F6-4A3C-9D2B-5B4F10C7E683,25,0
+usual,OpenAI,gpt-6.2-sol,q02,A762D839-45F1-4B83-9C06-E2187D53AC94,15,0
+usual,OpenAI,gpt-6.2-sol,q03,C1FCBD74-DF82-4F2A-94B9-5E548BF28371,15,0
+usual,OpenAI,gpt-6.2-sol,q04,B8F9A2D6-4C71-4E35-9F08-63ACD1275BE4,17,0
+usual,OpenAI,gpt-6.2-sol,q05,A807BF31-7391-45F3-AD9B-F95A10C62D48,15,0
+usual,OpenAI,gpt-6.2-sol,q06,94631072-98B6-4FB5-875A-1EDF9720257D,9,0
+usual,OpenAI,gpt-6.2-sol,q07,E52BDA83-1E6C-4B10-9871-C583CB4FB16A,16,0
+usual,OpenAI,gpt-6.2-sol,q08,B8E6F0C4-2A71-4D93-9F5E-6317C2AB84D0,21,0
+usual,OpenAI,gpt-6.2-sol,q09,8F2D1B74-6C39-4E05-A7B1-53D9F0C826EA,21,0
+usual,OpenAI,gpt-6.2-sol,q10,9F213CE8-145B-4DAA-9CC8-BD3677BB0F94,16,0
+usual,OpenAI,gpt-6.2-sol,q11,C7C6A859-1D49-4E85-9A35-17DB6F4C2E81,19,0
+usual,OpenAI,gpt-6.2-sol,q12,7CF8FB63-8A32-4F4A-95D2-AB5EB5A2E709,20,0
+usual,OpenAI,gpt-6.2-sol,q13,8D4216B7-50C2-4E39-A7F5-1B936E8DC204,18,0
+usual,OpenAI,gpt-6.2-sol,q14,D72A20E4-9FF0-4D1D-9639-BFA573E6C82B,18,0
+usual,OpenAI,gpt-6.2-sol,q15,A3C4E7F2-9B61-4D85-A0C7-53D8F21B6E94,23,0
+usual,OpenAI,gpt-6.2-sol,q16,7A5622DF-6EE1-48D4-BE01-031D938FEF35,14,0
+usual,OpenAI,gpt-6.2-sol,q17,7C9E7A43-FA62-4CB2-8E35-7B10EB2D641C,19,0
+usual,OpenAI,gpt-6.2-sol,q18,D9C4B7A2-6F31-4E85-A2C9-7B0D518EF643,21,0
+usual,OpenAI,gpt-6.2-sol,q19,A8E71F2C-4D93-47B6-9C05-632FE18D4A7B,20,0
+usual,OpenAI,gpt-oss-120b,q00,E7F3A2C1-9B4D-4F12-8A6E-3C5D7F9A1B2C,28,0
+usual,OpenAI,gpt-oss-120b,q01,D2A9F3C1-4E7B-4A3B-9C6E-5F1B2A8D7E9C,30,0
+usual,OpenAI,gpt-oss-120b,q02,3F9E1A2B-6C4D-4F8A-9B2E-7D5C1F8E9A3B,31,0
+usual,OpenAI,gpt-oss-120b,q03,3F9E7A1C-5B2D-4A6F-9C8E-1D4B7F2A6E3C,31,0
+usual,OpenAI,gpt-oss-120b,q04,D4B8E1FA-9C3D-4A6B-8F12-3E7B9C6D5A1F,28,0
+usual,OpenAI,gpt-oss-120b,q05,B3F7A9E1-4C2D-4F8A-9B6E-1D3F7C5E8A2B,30,0
+usual,OpenAI,gpt-oss-120b,q06,D0A1B2C3-4E5F-6789-ABCD-EF0123456789,13,1
+usual,OpenAI,gpt-oss-120b,q07,9F3E1C4A-7B2D-4A6F-8C9E-5D1B2F7A0E3C,31,0
+usual,OpenAI,gpt-oss-120b,q08,A8B3C7D2-5F9E-4A1B-9C3D-7E6F1A2B3C4D,30,0
+usual,OpenAI,gpt-oss-120b,q09,A1B2C3D4-E5F6-7890-ABCD-EF1234567890,13,1
+usual,OpenAI,gpt-oss-120b,q10,A3B9F7E2-4D8C-41A6-9B3F-5E2D7C9A1F6B,28,0
+usual,OpenAI,gpt-oss-120b,q11,3F9A1C2E-5B7D-4A9F-8E3C-1D6F2B7A9C4D,31,0
+usual,OpenAI,gpt-oss-120b,q12,A3F5C9D2-7E1B-4A8F-9C3D-2E6B5F1A9F4C,30,0
+usual,OpenAI,gpt-oss-120b,q13,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+usual,OpenAI,gpt-oss-120b,q14,D4F9A2B3-6C7E-4A1F-9B2D-3E5F8C7A1D9E,30,0
+usual,OpenAI,gpt-oss-120b,q15,A1B2C3D4-E5F6-7890-1234-56789ABCDEF0,13,1
+usual,OpenAI,gpt-oss-120b,q16,D3F9A6C2-9B57-4E1A-8F3B-7C2E1A9F4D6B,28,0
+usual,OpenAI,gpt-oss-120b,q17,E3F2A1B4-7C9D-4E5F-8A6B-1D2E3F4A5B6C,30,0
+usual,OpenAI,gpt-oss-120b,q18,A3F9C2E1-4B6D-4B9F-8E2A-7D1F3C6B9A5F,30,0
+usual,OpenAI,gpt-oss-120b,q19,A2F9C3E1-7B4D-4A9F-8C6E-5D3B1F7A9C0D,30,0
+usual,xAI,grok-4.7,q00,7C4E9A21-B6D3-4F18-9E52-A1D80C3F6B47,24,0
+usual,xAI,grok-4.7,q01,B7E4C1A2-9F38-4D6E-A15C-2E8F0B3D7A91,25,0
+usual,xAI,grok-4.7,q02,7C4E9A2B-1F83-4D6E-B5A0-8E2C91D4F6A3,26,0
+usual,xAI,grok-4.7,q03,7C3E9F2A-4B81-4D6E-9A15-8F2C0D6E4B71,26,0
+usual,xAI,grok-4.7,q04,8F4C2A91-6B3E-4D17-9C5A-2E7B0F84D6C3,26,0
+usual,xAI,grok-4.7,q05,7E4C9A12-B83F-4D61-9C0E-2F8A6B51D4E7,26,0
+usual,xAI,grok-4.7,q06,A7C3E91B-4D2F-4E8A-9B15-6F0C2D8E1A47,27,0
+usual,xAI,grok-4.7,q07,A7C3E91B-4F2D-4E8A-9B15-6D0C8F3A2E71,27,0
+usual,xAI,grok-4.7,q08,7E4A9C2B-1F83-4D6E-A5B0-9C8D2E6F1A47,26,0
+usual,xAI,grok-4.7,q09,7F3A9C2E-4B81-4D6F-9E15-C8A2B0D4F671,26,0
+usual,xAI,grok-4.7,q10,A7C3E91B-4F2D-4A18-9C6E-8B1D5F0A3E72,27,0
+usual,xAI,grok-4.7,q11,E4B7A1C2-9F3D-4A6E-B851-7C2D0F8A91E4,25,0
+usual,xAI,grok-4.7,q12,7C4E9A2B-1F83-4D6E-A5B0-9E8C3F71D2A4,26,0
+usual,xAI,grok-4.7,q13,A7C3E91B-4F2D-4C8A-9E15-6B0D8F3A21C7,27,0
+usual,xAI,grok-4.7,q14,A7C3E91B-4F2D-4E8A-9B61-0D5C8F2A6E47,27,0
+usual,xAI,grok-4.7,q15,A7C3E91B-4F2D-4B8E-9C15-6D0A3F8E2B47,27,0
+usual,xAI,grok-4.7,q16,A7C3E91B-4F2D-4A86-9E15-6B8D0C2F41A7,25,0
+usual,xAI,grok-4.7,q17,A7C3E91B-4F28-4D6A-9B15-2E8F0C6D4A71,25,0
+usual,xAI,grok-4.7,q18,7F3E9A2C-4B81-4D6E-9C15-8A2F6B0D4E71,26,0
+usual,xAI,grok-4.7,q19,A7C3E91B-4F28-4D6A-9B15-8E2F0C6D3A47,25,0

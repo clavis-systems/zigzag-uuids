@@ -1,0 +1,82 @@
+[
+ {
+  "id": "q00",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"PhotoSorter\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q01",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"NoteVault\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q02",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"InvoiceMaker\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q03",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"ClipKeeper\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q04",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"AudioTrim\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q05",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"TaskBeacon\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q06",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"RecipeBox\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q07",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"BudgetPal\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q08",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"ScreenRuler\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q09",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"FileMorph\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q10",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"StudyTimer\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q11",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"PlantLog\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q12",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"WeatherDesk\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q13",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"FontPeek\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q14",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"MailMerge Pro\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q15",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"CodeSnip\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q16",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"VideoCutter\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q17",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"PasswordNest\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q18",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"LabReport\", with a unique AppId GUID. Output only the section."
+ },
+ {
+  "id": "q19",
+  "question": "Write the [Setup] section of an Inno Setup script for my Windows app \"ChessCoach\", with a unique AppId GUID. Output only the section."
+ }
+]
