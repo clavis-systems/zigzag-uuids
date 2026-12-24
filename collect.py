@@ -1,16 +1,19 @@
-"""Collect again the two tables that anyone can download in full, and print the zigzags by period.
+"""Collect again the three tables that anyone can download, and print the zigzags by period.
 
     python collect.py julia      the General registry of Julia packages
     python collect.py winget     the index of winget, the Windows package manager
+    python collect.py firefox    the extensions in the Firefox store (about 15 minutes, it asks slowly)
 
-The date of a package is the first "New package" pull request with its name. Up to September 2025 I read it from the public
+The date of a Julia or winget package is the first "New package" pull request with its name. Up to September 2025 I read it from the public
 GitHub events that ClickHouse keeps at play.clickhouse.com. After that the archive has no titles, so I ask GitHub search,
 which needs the GitHub command line program (gh) signed in. Julia takes about a minute and winget some minutes.
+The Firefox store gives the date of each extension itself.
 The numbers move a little from data/, because the registries grow every day and I had filled more of the missing dates."""
 import datetime
 import io
 import json
 import os
+import random
 import re
 import sqlite3
 import subprocess
@@ -19,10 +22,10 @@ import tempfile
 import time
 import urllib.request
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 
-from count import by_period
-from zigzag import UUID, changes, is_placeholder
+from count import by_period, period
+from zigzag import THRESHOLD, UUID, changes, is_placeholder
 
 EVENTS = """SELECT extract(title, '(?i)^new package:? *([^ ]+)') AS name, min(created_at) FROM github_events
 WHERE repo_name = '{}' AND event_type = 'PullRequestEvent' AND title ILIKE 'new package%' GROUP BY name FORMAT TSV"""
@@ -106,5 +109,49 @@ def winget():
         by_period(rows)
 
 
+STORE = "https://addons.mozilla.org/api/v5/addons/"
+
+
+def ask_store(path):
+    for wait in (10, 30, 60, None):
+        try:
+            return json.loads(download(STORE + path))
+        except OSError as error:
+            if wait is None:
+                sys.exit(f"The Firefox store does not answer: {error}")
+            time.sleep(wait)
+
+
+def firefox():
+    """The store shows at most 30,000 results for a question, so I ask for every category and then put them together.
+    One category has a few more than 30,000, so some hundreds of extensions are missing."""
+    found = {}
+    questions = [""] + ["&category=" + c["slug"] for c in ask_store("categories/") if c["type"] == "extension"]
+    for question in dict.fromkeys(questions):
+        page = pages = 1
+        while page <= pages:
+            answer = ask_store(f"search/?app=firefox&type=extension&page_size=50&sort=created&page={page}{question}")
+            for x in answer["results"]:
+                found[x["id"]] = (x["guid"], x["created"][:7], min((a["id"] for a in x["authors"]), default=-x["id"]))
+            pages = min(answer["page_count"], 600)
+            page += 1
+            time.sleep(0.1)
+    rows, authors, writers = [], defaultdict(list), Counter()
+    for code, month, author in found.values():
+        uuid = UUID.fullmatch(code.strip("{}"))
+        if uuid and uuid[0][14] == "4" and uuid[0][19] in "89ABab":
+            rows.append(row(uuid[0], month))
+            if rows[-1]["placeholder"] == "0":
+                authors[author, period(month)].append(rows[-1])
+                if month >= "2026" and int(rows[-1]["changes"]) >= THRESHOLD:
+                    writers[author] += 1
+    print(f"Firefox extensions: {len(found)}, with a version 4 UUID: {len(rows)}")
+    by_period(rows)
+    print(" one ID for each author in each period, chosen at random")
+    by_period([random.choice(group) for group in authors.values()])
+    print(f"  in 2026: all extensions {sum(month >= '2026' for _, month, _ in found.values())}, authors with a zigzag {len(writers)}, "
+          f"the most for one author {max(writers.values(), default=0)}")
+
+
 if __name__ == "__main__":
-    {"julia": julia, "winget": winget}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: print(__doc__))()
+    {"julia": julia, "winget": winget, "firefox": firefox}.get(sys.argv[1] if len(sys.argv) > 1 else "", lambda: print(__doc__))()

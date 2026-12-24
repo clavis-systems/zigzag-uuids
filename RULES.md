@@ -22,6 +22,8 @@ The rules were in a private git repository, so this is not a public preregistrat
 | 10. Who signed the commit | 15:04 | Holds if at least 50% of the IDs in commits signed by an AI assistant are zigzags, at least 15 points more than in the others, with p under 0.01. | 66% against 35%, p 0.000000004 (one-sided test). | Holds |
 | 11a. The whole IDs of the models, in the world | 15:24 | Search GitHub for each of the 298 IDs that the models gave me. Holds if at least 10 are in public projects and none of 30 random ones is. Fails if 2 or fewer are. | 2 of 298, and both are made of pieces in order, like `1A2B3C4D-5E6F`. None of the 30 random IDs. | **Failed** |
 | 11b. The same ID again, with the usual settings | 15:24 | At temperature zero some models had given the same whole ID to different apps. Holds if with the usual settings at least 3 models of 2 companies do it in 25% of the answers. Fails if none does. | One of the 10 models from OpenAI, Google and xAI: Gemini 3.5 Flash-Lite, 6 of 20. | **I do not know** |
+| 12a. Firefox, the list of the store | 16:58 | Only version 4 IDs. Holds if under 0.5% before and at least 2% in 2026. Fails if 2026 is under 0.7%. I had already seen 8 IDs of December 2026, to test the access. | 0.19%, then 4.3%. | Holds |
+| 12b. Firefox, one ID per author | 18:18 | I had seen the counts month by month, and I was afraid that a few authors with many extensions made the result. The same limits as 12a, with one ID per author in each period, chosen at random. | 0.20%, then 6.1%. The zigzags of 2026 come from 379 authors, and nobody has more than 4. | Holds |
 
 Each time "holds" was the result that I thought most likely. It was wrong for 1, 4b, 6, 8, 9b, 11a and 11b.
 

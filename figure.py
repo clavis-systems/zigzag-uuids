@@ -11,13 +11,15 @@ NAMES = ["up to\nNov 2022", "Dec 2022\n- 2023", "2024", "2025", "2026"]
 winget = load("winget")
 PANELS = [("Inno Setup scripts on GitHub", "a sample, one per owner", "#257de0", load("inno_github")),
           ("Inno Setup programs in winget", "Microsoft's full list", "#257de0", [r for r in winget if r["kind"] == "inno"]),
+          ("WiX installer files on GitHub", "a sample, one per owner", "#257de0", load("wix_github")),
+          ("Firefox extensions", "almost the full store, version 4 IDs", "#257de0", [r for r in load("firefox") if r["v4"] == "1"]),
           ("Julia packages", "the full registry", "#257de0", load("julia")),
           ("Control: other installers in winget", "the ID usually comes from a tool", "#8a8f98",
            [r for r in winget if r["kind"] == "other"])]
 INK, SOFT = "#1f2328", "#57606a"
 plt.rcParams.update({"font.family": ["Segoe UI", "DejaVu Sans"], "font.size": 12.5, "text.color": INK, "axes.labelcolor": INK,
                      "xtick.color": SOFT, "ytick.color": SOFT})
-figure, axes = plt.subplots(2, 2, figsize=(11, 9.4), sharey=True)
+figure, axes = plt.subplots(2, 3, figsize=(16, 9.4), sharey=True)
 for ax, (title, note, color, rows) in zip(axes.flat, PANELS):
     for i, name in enumerate(PERIODS):
         k, n, _ = share([r for r in rows if period(r["month"]) == name])
@@ -40,5 +42,5 @@ for ax in axes[:, 0]:
 figure.suptitle("IDs that should be random and are not", x=0.012, ha="left", fontsize=18, fontweight="bold")
 figure.text(0.012, 0.012, "A random ID does this 0.23% of the time. Thin lines: 95% intervals. The date is when the file or the "
             "program first appeared.", fontsize=11, color=SOFT)
-figure.subplots_adjust(left=0.075, right=0.99, top=0.87, bottom=0.13, wspace=0.06, hspace=0.62)
+figure.subplots_adjust(left=0.052, right=0.995, top=0.87, bottom=0.13, wspace=0.06, hspace=0.62)
 figure.savefig("figure.png", dpi=150)

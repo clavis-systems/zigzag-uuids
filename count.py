@@ -113,6 +113,15 @@ if __name__ == "__main__":
     print(" only the UUIDs in version 4 form")
     by_period([r for r in julia if r["v4"] == "1"])
 
+    firefox = load("firefox")
+    print("\nFirefox extensions in the store, the ones whose ID is a UUID:", len(firefox))
+    print(" only the UUIDs in version 4 form")
+    by_period([r for r in firefox if r["v4"] == "1"])
+    print(" the same, one ID per author in each period, chosen at random")
+    by_period([r for r in firefox if r["one_per_author"] == "1"])
+    print(" the others")
+    by_period([r for r in firefox if r["v4"] == "0"])
+
     winget = load("winget")
     for kind, name in (("inno", "Inno Setup installers"), ("other", "other installers"), ("msi_upgrade", "MSI upgrade codes")):
         rows = [r for r in winget if r["kind"] == kind]

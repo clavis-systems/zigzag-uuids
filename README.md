@@ -2,32 +2,27 @@
 
 *Emanuele Rizzan ([clavis-systems](https://github.com/clavis-systems)), December 2026.*
 
-An installer made with Inno Setup has an ID that must be different from all the others. The computer can draw it at
-random. I looked at public scripts on GitHub. Before ChatGPT, 1 ID in 356 had a pattern that random IDs almost never
-have. **In 2026 it is 275 in 692, which is 40%.**
+Programs, browser extensions and packages have an ID that must be different from all the others. The computer can draw
+it at random. A language model that writes it from memory often does something else: letter, digit, letter, digit. You
+can see it with your eyes:
 
-You can see the pattern with your eyes. I asked some models for the installer settings of an app called PhotoSorter,
-"with a unique AppId GUID". These are four of the answers, and then three IDs made by Python. "Changes" means how many
-times the ID goes from a letter to a digit, or from a digit to a letter:
+![Seven IDs, one per line. The four written by models go mostly letter, digit, letter, digit. The three drawn by Python do not](ids.png)
 
-```text
-Claude Opus 4.8   8F3A1C2D-4B5E-4A6F-9C7D-1E2F3A4B5C6D   31 changes
-GPT-5.4 nano      B4D8B7F1-6A9F-4C7C-9B9F-2B1A6B9E3C4D   30 changes
-Gemma 4 31B       A4B2C8D1-7E3F-4C92-B0A5-D6E1F2A3B4C5   29 changes
-Grok 4.7          7C4E9A21-B6D3-4F18-9E52-A1D80C3F6B47   24 changes
+**[Try it with your own IDs](https://clavis-systems.github.io/zigzag-uuids/).** The page works in your browser and
+sends nothing.
 
-uuid.uuid4()      9FDBC396-C57F-4F14-B898-0AFDCCE862E6   14 changes
-uuid.uuid4()      07778303-73BC-4165-8E18-4EAF0AA7DBC3   10 changes
-uuid.uuid4()      79A60E77-4B67-4C0F-9044-32E0FFAB55C1   16 changes
-```
+The first four are answers to the same request: the installer settings of an app called PhotoSorter, "with a unique
+AppId GUID". The models did not draw a random number. They wrote something that looks like one.
 
-Letter, digit, letter, digit. The model did not draw a random number. It wrote something that looks like one.
+An ID like this (a UUID, or GUID) has 32 characters, so it can have at most 31 changes between letters and digits. A
+random version 4 ID has about 14. It has 23 or more only 0.23% of the time, and this can be calculated exactly. I call
+an ID with 23 or more changes a **zigzag**.
 
-An ID like this (a UUID, or GUID) has 32 characters, so it can have at most 31 changes. A random version 4 ID has
-about 14. It has 23 or more only 0.23% of the time, and this can be calculated exactly. I call an ID with 23 or more
-changes a **zigzag**. Then I counted the zigzags in public software, year by year.
+Then I counted the zigzags in public software, year by year. In a sample of installer scripts on GitHub, one per
+owner, they were 1 in 356 before ChatGPT. **In 2026 they are 275 in 692, which is 40%.** Among the Firefox extensions
+that have a version 4 ID they went from 0.2% to 4.3%.
 
-![Share of zigzag IDs by period in four groups](figure.png)
+![Share of zigzag IDs by period in six groups](figure.png)
 
 ## What I found
 
@@ -36,6 +31,7 @@ changes a **zigzag**. Then I counted the zigzags in public software, year by yea
 | Inno Setup scripts on GitHub, one per owner | 1 of 356 (0.3%) | 275 of 692 (39.7%, interval 36 to 43) |
 | WiX installer files on GitHub, one per owner | 0 of 328 | 71 of 243 (29.2%, interval 24 to 35) |
 | Inno Setup programs in winget, Microsoft's list | 3 of 250 (1.2%) | 249 of 707 (35.2%, interval 32 to 39) |
+| Firefox extensions, only the version 4 IDs | 36 of 19,443 (0.2%) | 394 of 9,244 (4.3%, interval 3.9 to 4.7) |
 | Julia packages, the full registry | 21 of 6,363 (0.3%) | 71 of 2,001 (3.5%, interval 2.8 to 4.5) |
 | Minecraft Bedrock add-ons on GitHub, one per owner | 0 of 84 | 18 of 196 (9.2%, interval 6 to 14) |
 | MSI upgrade codes in winget | 0 of 42 | 49 of 721 (6.8%, interval 5 to 9) |
@@ -52,6 +48,24 @@ kind it is still 221 of 637 (35%).
 The control matters. For the other installers in winget the ID usually comes from the tool that builds the installer,
 and there nothing changed. In Julia the package tool makes the ID too, so there I expected a small effect, and it is
 small.
+
+**Firefox.** On 24 December 2026 I downloaded the list of the extensions in the Firefox store: 133,144 of about 133,500
+(for its biggest category the store shows only the first 30,000). The table counts the ones whose ID is a version 4
+UUID, because only for those I can calculate what chance does. One author can have many extensions, so I counted again
+with one ID per author in each period: 31 of 15,622 (0.2%) before ChatGPT and 345 of 5,686 (6.1%) in 2026. The 394
+zigzags of 2026 come from 379 different authors.
+
+Be careful with the 4.3%:
+
+- The store makes many IDs itself, at random, but a Manifest V3 extension must
+  [bring its own ID](https://extensionworkshop.com/documentation/develop/extensions-and-the-add-on-id/), and today most
+  new extensions have an ID that looks like an email address. So there are fewer random UUIDs, and this makes the share
+  of zigzags bigger. Over all the extensions, with any kind of ID, the zigzags were 36 of 27,065 (0.1%) before ChatGPT
+  and 394 of 64,451 (0.6%) in 2026.
+- The year is not even: 10.0% from January to June, 3.0% from July to December, when many more version 4 IDs came in.
+- Some UUIDs do not have the version 4 form. There the zigzags were 1 of 108 before ChatGPT, 603 of 1,599 in 2025 and
+  117 of 475 in 2026. But in 2025 most of these accounts have account numbers very close to each other, so maybe it is
+  one group with many accounts. I leave them out of the table.
 
 **Who writes them.** For the 2026 Inno Setup scripts I also looked at the commit that wrote the ID. When the commit is
 signed by an AI assistant, 69 of 104 IDs are zigzags (66%). When it is not, 206 of 583 (35%). Many people use an
@@ -128,11 +142,13 @@ not a proof. But 400 zigzags in 1,000 IDs cannot be chance.
 - It does not say which model wrote an ID.
 - It can miss a lot. An assistant that runs a command gets a random ID, and nobody can see it from the ID.
 - The GitHub samples are not random samples. They are what GitHub search shows, in 9 groups by file size, one file per
-  owner. This is why I also used winget and Julia, which are complete lists.
+  owner. This is why I also used winget and Julia, which are complete lists, and the Firefox store,
+  which is almost complete.
 - There are few GitHub files between the two periods (45 from December 2022 to 2023, 55 from 2024, 81 from 2025), so
   those bars are only an indication.
 - The date is the first commit of the file, or the day the program entered the list. An old program can get a new ID.
   This happened with the 3 old zigzags in winget: the ID first appears there in 2026.
+- The Firefox list has only the extensions that are in the store today. The ones that were removed are not there.
 
 I wrote each rule and my guess before I looked at the data. Some guesses were wrong. They are all in
 [RULES.md](RULES.md). The rules were in a private repository, so you have to trust me on the times.
@@ -147,16 +163,18 @@ I was not the first to see this. I found these after my first counts:
 - [A Claude Code issue](https://github.com/anthropics/claude-code/issues/23222) reports invented UUIDs.
 - [Julia users](https://discourse.julialang.org/t/llms-and-uuids/115217) talked about it already in June 2024.
 
-What I add is a test with a background that can be calculated, the counts year by year, two complete lists, and a
-control.
+What I add is a test with a background that can be calculated, the counts year by year, three lists that are
+complete or almost, and a control.
 
 ## Files
 
 - `zigzag.py`: the test, for any file or folder.
-- `count.py`: the counts on this page, from the files in `data/`. Run `python count.py`.
-- `collect.py`: collects the Julia and winget lists again from the public sources. For the dates it needs the [GitHub
-  CLI](https://cli.github.com). The lists change every day, so expect small differences.
-- `figure.py`: the figure.
+- `index.html`: the page where you can try your own IDs. It does the same test.
+- `count.py`: the counts on this page, from the files in `data/`. Run `python count.py`. The totals of the Firefox
+  store and the number of authors come from `collect.py`, because I do not publish anything about the authors.
+- `collect.py`: collects the Julia, winget and Firefox lists again from the public sources. For the dates of the first two
+  it needs the [GitHub CLI](https://cli.github.com). The lists change every day, so expect small differences.
+- `figure.py` and `ids.py`: the two figures.
 - `data/`: one line per ID, with the month and the number of changes. There are no names of projects or people, and
   the IDs are replaced by a code. The GitHub issues file has only totals. `models.csv` has the full ID from each
   answer.
