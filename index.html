@@ -35,7 +35,7 @@ button.plain{background:none;color:var(--ink);border-color:var(--line)}
 <label for="t">Paste an ID, or a text with IDs in it</label>
 <textarea id="t" spellcheck="false" placeholder="8F3A1C2D-4B5E-4A6F-9C7D-1E2F3A4B5C6D"></textarea>
 <button id="go">Look at it</button><button id="ex" class="plain">Show me examples</button><button id="my" class="plain">Make a random one</button>
-<p class="soft" style="margin-top:12px">Everything stays in this page. Nothing is sent anywhere. The chances are for version 4 IDs, the ones that are drawn at random.</p>
+<p class="soft" style="margin-top:12px">Everything stays in this page. Nothing is sent anywhere. The chances are only for version 4 IDs, the ones that are drawn at random.</p>
 <div id="sum" role="status"></div>
 <div id="out"></div>
 </main>
@@ -46,6 +46,7 @@ const THRESHOLD=23, PIECES=['A1B2C3','12345678','23456789','ABCDEF','DEADBEEF'],
 const digits=u=>u.replace(/-/g,'').toUpperCase(), letter=c=>/[A-F]/.test(c);
 const changes=u=>{const h=digits(u);let n=0;for(let i=1;i<32;i++)n+=letter(h[i])!==letter(h[i-1]);return n};
 const isPlaceholder=u=>{const h=digits(u);return PIECES.some(p=>h.includes(p))||/(.)\1{5}/.test(h)||new Set(h).size<6};
+const isV4=u=>/^.{12}4.{3}[89AB]/.test(digits(u)); // the chances are exact only for these
 function background(){ // exact chance of 0 to 31 changes in a random version 4 UUID
   let s=[[],[]];
   for(let i=0;i<32;i++){
@@ -64,15 +65,16 @@ function odds(p){ // 0.63 -> "63 random IDs in 100 change", 0.0007 -> "1 random 
 }
 function verdict(u){
   const n=changes(u);
-  if(isPlaceholder(u))return ['A placeholder','It has a piece like 12345678 or A1B2C3, or the same character many times. Many programs share IDs like this one.'];
-  if(n>=THRESHOLD)return ['A zigzag: probably not random','It changes '+n+' times between letters and digits. Only '+odds(atLeast(n))+' that much or more.'];
-  return ['Nothing strange','It changes '+n+' times between letters and digits. '+odds(atLeast(n))+' that much or more.'];
+  if(isPlaceholder(u))return ['It looks like a placeholder','It has a piece like 12345678 or A1B2C3, or the same few characters many times. Many programs can share an ID like this one.'];
+  if(!isV4(u))return [n>=THRESHOLD?'A zigzag, but not a version 4 ID':'Not a version 4 ID','It changes '+n+' times between letters and digits. This kind of ID is not all random, so I cannot say how rare that is.'];
+  if(n>=THRESHOLD)return ['A zigzag: rare for a random ID','It changes '+n+' times between letters and digits. Only '+odds(atLeast(n))+' that much or more. It is a reason to look, not a proof.'];
+  return ['Not a zigzag','It changes '+n+' times between letters and digits. '+odds(atLeast(n))+' that much or more. This does not prove that it is random.'];
 }
 function look(){
   const found=[...new Set(($('t').value.match(/(?<![0-9A-Fa-f])[0-9A-Fa-f]{8}-(?:[0-9A-Fa-f]{4}-){3}[0-9A-Fa-f]{12}(?![0-9A-Fa-f])/g)||[]).map(x=>x.toUpperCase()))];
   $('out').replaceChildren();
-  const z=found.filter(u=>!isPlaceholder(u)&&changes(u)>=THRESHOLD).length;
-  $('sum').textContent=found.length?(found.length===1?'1 ID':found.length+' IDs')+', '+(z===1?'1 zigzag':z+' zigzags')+(found.length>=100?'. By chance I expect about '+(found.length*atLeast(THRESHOLD)).toFixed(found.length<2000?1:0):'')+(found.length>200?'. Here are the first 200':''):'No ID found. It should look like 8-4-4-4-12 characters, from 0 to 9 and from A to F.';
+  const z=found.filter(u=>!isPlaceholder(u)&&changes(u)>=THRESHOLD).length, v4=found.filter(u=>isV4(u)&&!isPlaceholder(u)).length, zv4=found.filter(u=>isV4(u)&&!isPlaceholder(u)&&changes(u)>=THRESHOLD).length;
+  $('sum').textContent=found.length?(found.length===1?'1 ID':found.length+' IDs')+', '+(z===1?'1 zigzag':z+' zigzags')+(v4>=100?'. By chance I expect about '+(v4*atLeast(THRESHOLD)).toFixed(v4<2000?1:0)+' in the '+v4+' version 4 IDs, and '+(zv4===1?'1 is':zv4+' are')+' there':'')+(found.length>200?'. Here are the first 200':''):'No ID found. It should look like 8-4-4-4-12 characters, from 0 to 9 and from A to F.';
   for(const u of found.slice(0,200)){
     const box=document.createElement('div'),row=document.createElement('div'),[a,b]=verdict(u);
     box.className='id';row.className='cells';row.setAttribute('role','img');row.setAttribute('aria-label',u);

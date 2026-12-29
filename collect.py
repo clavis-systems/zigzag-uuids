@@ -2,7 +2,7 @@
 
     python collect.py julia      the General registry of Julia packages
     python collect.py winget     the index of winget, the Windows package manager
-    python collect.py firefox    the extensions in the Firefox store (about 15 minutes, it asks slowly)
+    python collect.py firefox    the extensions in the Firefox store (it asks slowly: from 15 minutes to an hour)
 
 The date of a Julia or winget package is the first "New package" pull request with its name. Up to September 2025 I read it from the public
 GitHub events that ClickHouse keeps at play.clickhouse.com. After that the archive has no titles, so I ask GitHub search,
@@ -149,6 +149,7 @@ def firefox():
     by_period(rows)
     print(" one ID for each author in each period, chosen at random")
     by_period([random.choice(group) for group in authors.values()])
+    print(f"  up to November 2022: all extensions {sum(month < '2022-12' for _, month, _ in found.values())}")
     print(f"  in 2026: all extensions {sum(month >= '2026' for _, month, _ in found.values())}, authors with a zigzag {len(writers)}, "
           f"the most for one author {max(writers.values(), default=0)}")
 
